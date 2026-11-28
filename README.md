@@ -2,9 +2,7 @@
  
 [Українська версія](README.uk.md)
  
-This repository holds independent T-SQL practice — not course assignments.
-The goal is to build fluency in SQL as I move through topics, and to keep a working record of what's been practiced.
-This isn't my main portfolio repository: presentation-ready projects live in a separate repository.
+This repository holds my independent T-SQL practice. The goal is to build fluency in SQL as I move through topics, and to keep a record of what's been practiced.
  
 ## Databases:
  
@@ -32,7 +30,7 @@ Folders match the order these topics were studied in.
  
 ## Difficulty levels
  
-Kept for reference — not a strict rubric.
+Kept for reference.
  
 | Level | Covers |
 |---|---|
@@ -174,3 +172,21 @@ Kept for reference — not a strict rubric.
 | `manager_category_matrix.sql` | CROSS JOIN planning matrix of all manager–category combinations, verified against actual sales coverage | Advanced |
 | `supplier_profitability_ranking.sql` | Suppliers ranked by total stock value with product count and average price | Intermediate |
 | `sales_geography_report.sql` | Sales geography: unique customers, order count and average freight per country, countries with more than one customer only | Advanced |
+
+## 07 — Subqueries (13 tasks)
+
+| File | Task | Level |
+|---|---|---|
+| `products_above_average_price.sql` | Northwind. Which products cost more than the average product in the catalog? Most expensive first | Intermediate |
+| `products_above_category_average.sql` | Northwind. Which products cost more than the average product of their own category? | Intermediate |
+| `products_priced_above_all_seafood.sql` | Northwind. Which products cost more than every product in the Seafood category? | Intermediate |
+| `last_order_per_customer_tiebreak.sql` | Northwind. The latest order of each customer, one row per customer. If there are several on the same day, take the one placed later | Advanced |
+| `orders_above_average_order_total.sql` | Northwind. Which orders have a total value above the average order value (discounts included)? Largest first | Advanced |
+| `top2_products_per_category_cross_apply.sql` | Northwind. The two most expensive products in each category, with the category name. On equal prices, the product with the lower number is taken. | Advanced |
+| `customers_order_count_update_in_transaction.sql` | Northwind. On a copy of the customers table, add each customer's order count (0 if no orders). Run the changes in a transaction, show how many rows were updated, and roll back | Intermediate |
+| `not_in_vs_not_exists_with_null.sql` | Northwind. On a copy of the orders table, remove the customer from order 10248, build a "customers without orders" report in 2 different ways, compare the number of customers found, and roll back the changes | Advanced |
+| `pubs_titles_never_sold.sql` | pubs. Which books have never been sold? | Intermediate |
+| `pubs_employees_above_job_average_level.sql` | pubs. Which employees have a job level above the average level among those holding the same job? | Intermediate |
+| `pubs_stores_above_average_total_qty.sql` | pubs. Which stores sold more books (in units) than the average store with sales sells? | Advanced |
+| `aw_latest_order_per_salesperson.sql` | AdventureWorks2025. The latest order of each salesperson, one row per salesperson. Orders without a salesperson are not counted. If there are several on the same day, take the one placed later | Advanced |
+| `wwi_customers_active_inactive_2015_2016.sql` | WideWorldImporters. Which customers ordered in 2015 but placed no orders in 2016? | Advanced |
